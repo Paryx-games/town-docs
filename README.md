@@ -1,11 +1,11 @@
 ---
-description: Build interactive doors, buttons, cameras, and sound effects in Town.
 keywords:
   - wiring
   - f3x
   - btools
   - wire
   - wires
+description: Build interactive doors, buttons, cameras, and sound effects in Town.
 icon: wifi
 cover: .gitbook/assets/attachment.gif
 coverY: 0
@@ -44,13 +44,27 @@ tags:
 
 ## Roblox Town Wiring Guide
 
+{% hint style="warning" %}
+This guide may be a little behind, as it is managed by a single person (me, [paryx](https://paryx.uk/)). **I try to update it as frequently as I can.**
+{% endhint %}
+
 Doors that slide. Buttons that actually do things. Security cameras, jumpscare sounds, logic puzzles. All of it runs on **wires**, and a wire is just a **texture placed on a part**. The texture's settings decide what the part does.
 
 New here? Read **Quick start** and **Circuit rules**, then jump to whatever you want to build. This guide is split into two sections: **Live Game** (the main game) and **Debug** (the debug game). Already wiring? Each section has a **Cheat sheet** with every wire on one page.
 
 {% hint style="info" %}
-**Settings shorthand:** **R1** and **R2** are the Repeat boxes. **Img** is Image ID. **O1** and **O2** are the Offset boxes (left and right).
+**Settings shorthand:**
+
+**R1** and **R2** are the Repeat boxes.
+
+**Img** is Image ID.
+
+**O1** and **O2** are the Offset boxes (left and right).
+
+See image below for more details.
 {% endhint %}
+
+<div align="left"><figure><img src=".gitbook/assets/Untitled-2026-12-03-1630.png" alt=""><figcaption></figcaption></figure></div>
 
 ***
 
@@ -341,6 +355,7 @@ Wire not doing anything? Check these in order:
 6. Does the monitor's group have at least **two parts**?
 7. Are you using a wire from the **Debug** section in the Live Game? Those only work in the debug game.
 8. Is a **debounce** cooldown still running?
+9. Is the plot **already wired**? If so, nothing will change on live wires that are selected.
 
 ***
 
@@ -355,4 +370,6 @@ Wire not doing anything? Check these in order:
 
 ## Credits
 
-DecodeUnicode (Town creator, official guide). Snqwq (community guide).
+**DecodeUnicode** (Town creator, official guide)
+
+**Snqwq** (community guide)
