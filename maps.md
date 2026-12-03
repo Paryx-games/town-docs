@@ -3,7 +3,6 @@ description: All the maps available in private servers with commands
 icon: map
 cover: .gitbook/assets/image (8).png
 coverY: 0
-coverHeight: 700
 layout:
   width: wide
   cover:

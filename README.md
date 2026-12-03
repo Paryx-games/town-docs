@@ -13,7 +13,7 @@ layout:
   width: wide
   cover:
     visible: true
-    size: full
+    size: background
     mask: radial
   title:
     visible: true
