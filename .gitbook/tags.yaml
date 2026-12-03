@@ -1,6 +1,16 @@
 - tag: wiring
   label: wiring
   icon: wifi
+  color: green
 - tag: f3x
   label: f3x
   icon: hammer
+  color: violet
+- tag: commands
+  label: commands
+  icon: square-terminal
+  color: pink
+- tag: private-server
+  label: private server
+  icon: lock
+  color: red
