@@ -1,10 +1,16 @@
 ---
 description: Build interactive doors, buttons, cameras, and sound effects in Town.
+keywords:
+  - wiring
+  - f3x
+  - btools
+  - wire
+  - wires
 icon: wifi
 cover: .gitbook/assets/attachment.gif
 coverY: 0
 layout:
-  width: default
+  width: wide
   cover:
     visible: true
     size: full
@@ -27,6 +33,11 @@ layout:
     visible: true
   anchors:
     visible: true
+metaLinks:
+  canonical: ./
+tags:
+  - wiring
+  - f3x
 ---
 
 # Wiring guide
@@ -93,22 +104,22 @@ Wires **1 to 13**, plus wire **14** with Img `1` to `3`, are available here. For
 
 Every Live Game wire at a glance. Details for each one are in the sections below.
 
-| Wire | Name | Category | Needs |
-| ---- | ---- | -------- | ----- |
-| **1** | Start position | Movement | R2 time, Img sound |
-| **2** | End position | Movement | R2 time, Img sound |
-| **3** | Sender | Signals | R2 order |
-| **4** | Receiver | Signals | R2 order |
-| **5** | Force gate | Signals | R2 mode `1` to `6` |
-| **6** | Shoot gate | Trigger | Img sound |
-| **7** | Touch gate | Trigger | R2 mode, Img filter |
-| **8** | Monitor | Cameras | 2+ parts in group |
-| **9** | Camera | Cameras | R2 display order |
-| **10** | Logic gate | Signals | R2 gate `1` to `7` |
-| **11** | Easing style | Movement | R2 curve, Img direction |
-| **12** | Easing direction | Movement | R2 `1` to `3`, Img direction |
-| **13** | Debounce | Signals | R2 cooldown (seconds) |
-| **14** | Audio modification | Audio | Img mode `1` to `3`, R2 value |
+| Wire   | Name               | Category | Needs                         |
+| ------ | ------------------ | -------- | ----------------------------- |
+| **1**  | Start position     | Movement | R2 time, Img sound            |
+| **2**  | End position       | Movement | R2 time, Img sound            |
+| **3**  | Sender             | Signals  | R2 order                      |
+| **4**  | Receiver           | Signals  | R2 order                      |
+| **5**  | Force gate         | Signals  | R2 mode `1` to `6`            |
+| **6**  | Shoot gate         | Trigger  | Img sound                     |
+| **7**  | Touch gate         | Trigger  | R2 mode, Img filter           |
+| **8**  | Monitor            | Cameras  | 2+ parts in group             |
+| **9**  | Camera             | Cameras  | R2 display order              |
+| **10** | Logic gate         | Signals  | R2 gate `1` to `7`            |
+| **11** | Easing style       | Movement | R2 curve, Img direction       |
+| **12** | Easing direction   | Movement | R2 `1` to `3`, Img direction  |
+| **13** | Debounce           | Signals  | R2 cooldown (seconds)         |
+| **14** | Audio modification | Audio    | Img mode `1` to `3`, R2 value |
 
 ***
 
@@ -136,14 +147,14 @@ For wires **11** and **12**, use **Img** to choose direction: `0` both ways, `1`
 
 The force gate rewrites the signal a sender sends out. Think of a door as the example.
 
-| R2 | Mode | What it does |
-| -- | ---- | ------------ |
-| `1` | Negative on activation | When activated, sends a negative signal. An open door closes. A closed door stays closed. Deactivating does nothing. |
-| `2` | Positive on activation | When activated, sends a positive signal. A closed door opens. An open door stays open. Deactivating does nothing. |
-| `3` | Negative on deactivation | Activating does nothing. When deactivated, sends a negative signal. |
-| `4` | Positive on deactivation | Activating does nothing. When deactivated, sends a positive signal. |
-| `5` | Always off | Always outputs an off signal, no matter what happens. |
-| `6` | Always on | Always outputs an on signal, no matter what happens. |
+| R2  | Mode                     | What it does                                                                                                         |
+| --- | ------------------------ | -------------------------------------------------------------------------------------------------------------------- |
+| `1` | Negative on activation   | When activated, sends a negative signal. An open door closes. A closed door stays closed. Deactivating does nothing. |
+| `2` | Positive on activation   | When activated, sends a positive signal. A closed door opens. An open door stays open. Deactivating does nothing.    |
+| `3` | Negative on deactivation | Activating does nothing. When deactivated, sends a negative signal.                                                  |
+| `4` | Positive on deactivation | Activating does nothing. When deactivated, sends a positive signal.                                                  |
+| `5` | Always off               | Always outputs an off signal, no matter what happens.                                                                |
+| `6` | Always on                | Always outputs an on signal, no matter what happens.                                                                 |
 
 </details>
 
@@ -153,15 +164,15 @@ The force gate rewrites the signal a sender sends out. Think of a door as the ex
 
 Logic gates take receiver inputs (**a** and **b**) and decide the output. The output can also move the group.
 
-| R2 | Gate | Logic | Output is ON when |
-| -- | ---- | ----- | ----------------- |
-| `1` | OR | a or b | at least one input is on |
-| `2` | AND | a and b | both inputs are on |
-| `3` | NOT | not a | the input is off |
-| `4` | NAND | not (a and b) | anything except both on |
-| `5` | NOR | not (a or b) | both inputs are off |
-| `6` | XOR | a or b, not both | exactly one input is on |
-| `7` | XNOR | opposite of XOR | both on or both off |
+| R2  | Gate | Logic            | Output is ON when        |
+| --- | ---- | ---------------- | ------------------------ |
+| `1` | OR   | a or b           | at least one input is on |
+| `2` | AND  | a and b          | both inputs are on       |
+| `3` | NOT  | not a            | the input is off         |
+| `4` | NAND | not (a and b)    | anything except both on  |
+| `5` | NOR  | not (a or b)     | both inputs are off      |
+| `6` | XOR  | a or b, not both | exactly one input is on  |
+| `7` | XNOR | opposite of XOR  | both on or both off      |
 
 NOT is meant for a single input. See **Known gaps** for a note on how it behaves with more than one.
 
@@ -193,12 +204,12 @@ Players interact with a monitor to flip through its cameras. Camera **R2: 1** al
 
 #### Audio modification modes (wire 14)
 
-| Img | Mode | Settings |
-| --- | ---- | -------- |
-| `0` | Nothing | No change. |
-| `1` | Looping | The wire's state controls the audio. Activation plays it, deactivation stops it. |
-| `2` | Playback speed | **R2:** speed. |
-| `3` | Volume | **R2:** volume, `0` to `1`. |
+| Img | Mode           | Settings                                                                         |
+| --- | -------------- | -------------------------------------------------------------------------------- |
+| `0` | Nothing        | No change.                                                                       |
+| `1` | Looping        | The wire's state controls the audio. Activation plays it, deactivation stops it. |
+| `2` | Playback speed | **R2:** speed.                                                                   |
+| `3` | Volume         | **R2:** volume, `0` to `1`.                                                      |
 
 {% hint style="warning" %}
 Use playback speed responsibly. As **milda** put it:\
@@ -262,14 +273,14 @@ Wires **15 to 19**, plus wire **14** with Img `4` to `6`, are available here. Ev
 
 Every debug-only wire at a glance. Details for each one are in the sections below.
 
-| Wire | Name | Category | Needs |
-| ---- | ---- | -------- | ----- |
-| **14** | Audio modification | Audio | Img mode `4` to `6`, O1/O2 ranges |
-| **15** | Sound effects | Audio | Img effect, R2/O1/O2 |
-| **16** | Effect priority | Audio | R2 priority |
-| **17** | Seated | Trigger | R2 mode, on the seat |
-| **18** | Interact seat | Trigger | On the seat |
-| **19** | Toggler | Other | R2 `1` or `2` |
+| Wire   | Name               | Category | Needs                             |
+| ------ | ------------------ | -------- | --------------------------------- |
+| **14** | Audio modification | Audio    | Img mode `4` to `6`, O1/O2 ranges |
+| **15** | Sound effects      | Audio    | Img effect, R2/O1/O2              |
+| **16** | Effect priority    | Audio    | R2 priority                       |
+| **17** | Seated             | Trigger  | R2 mode, on the seat              |
+| **18** | Interact seat      | Trigger  | On the seat                       |
+| **19** | Toggler            | Other    | R2 `1` or `2`                     |
 
 ***
 
@@ -285,10 +296,10 @@ Every debug-only wire at a glance. Details for each one are in the sections belo
 
 #### Audio modification modes (wire 14)
 
-| Img | Mode | Settings |
-| --- | ---- | -------- |
-| `4` | Playback range | **O1:** start second. **O2:** end second. |
-| `5` | Looping range | **O1:** loop start second. **O2:** loop end second. |
+| Img | Mode              | Settings                                                                  |
+| --- | ----------------- | ------------------------------------------------------------------------- |
+| `4` | Playback range    | **O1:** start second. **O2:** end second.                                 |
+| `5` | Looping range     | **O1:** loop start second. **O2:** loop end second.                       |
 | `6` | Fade-out distance | **O1:** lower distance. **O2:** upper distance. Both capped at 200 studs. |
 
 #### Sound effect settings (wire 15)
