@@ -35,10 +35,10 @@ layout:
 
 Doors that slide. Buttons that actually do things. Security cameras, jumpscare sounds, logic puzzles. All of it runs on **wires**, and a wire is just a **texture placed on a part**. The texture's settings decide what the part does.
 
-New here? Read **Quick start** and **Circuit rules**, then jump to whatever you want to build. Already wiring? The **Cheat sheet** has every wire on one page.
+New here? Read **Quick start** and **Circuit rules**, then jump to whatever you want to build. This guide is split into two sections: **Live Game** (the main game) and **Debug** (the debug game). Already wiring? Each section has a **Cheat sheet** with every wire on one page.
 
 {% hint style="info" %}
-**Settings shorthand:** **R1** and **R2** are the Repeat boxes. **Img** is Image ID. **O1** and **O2** are the Offset boxes (left and right). Items marked **debug** are unavailable in the main game.
+**Settings shorthand:** **R1** and **R2** are the Repeat boxes. **Img** is Image ID. **O1** and **O2** are the Offset boxes (left and right).
 {% endhint %}
 
 ***
@@ -83,9 +83,15 @@ Every circuit needs a **Start (1)** and **End (2)** wire, including **Transmitte
 
 ***
 
-## Cheat sheet
+## Live Game
 
-Every wire at a glance. Details for each one are in the sections below.
+Everything in this section works in the main game: [town - Roblox](https://www.roblox.com/games/4991214437/town)
+
+Wires **1 to 13**, plus wire **14** with Img `1` to `3`, are available here. For everything else, see the **Debug** section.
+
+### Live Game cheat sheet
+
+Every Live Game wire at a glance. Details for each one are in the sections below.
 
 | Wire | Name | Category | Needs |
 | ---- | ---- | -------- | ----- |
@@ -102,16 +108,11 @@ Every wire at a glance. Details for each one are in the sections below.
 | **11** | Easing style | Movement | R2 curve, Img direction |
 | **12** | Easing direction | Movement | R2 `1` to `3`, Img direction |
 | **13** | Debounce | Signals | R2 cooldown (seconds) |
-| **14** | Audio modification | Audio | Img mode, R2 value |
-| **15** | Sound effects *(debug)* | Audio | Img effect, R2/O1/O2 |
-| **16** | Effect priority *(debug)* | Audio | R2 priority |
-| **17** | Seated *(debug)* | Trigger | R2 mode, on the seat |
-| **18** | Interact seat *(debug)* | Trigger | On the seat |
-| **19** | Toggler *(debug)* | Other | R2 `1` or `2` |
+| **14** | Audio modification | Audio | Img mode `1` to `3`, R2 value |
 
 ***
 
-## Movement
+### Movement
 
 Use these wires to create doors, moving platforms, and animated objects.
 
@@ -125,7 +126,7 @@ For wires **11** and **12**, use **Img** to choose direction: `0` both ways, `1`
 
 ***
 
-## Signals and logic
+### Signals and logic
 
 <table><thead><tr><th width="63">Wire</th><th>Friendly Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>3</strong></td><td><strong>Sender</strong></td><td>Sends a signal to same-color receivers.</td><td><strong>R2:</strong> activation order. Lower values run first.</td></tr><tr><td><strong>4</strong></td><td><strong>Receiver</strong></td><td>Receives a same-color sender signal. It activates a start or end wire.</td><td><strong>R2:</strong> activation order. Lower values run first.</td></tr><tr><td><strong>5</strong></td><td><strong>Force gate</strong></td><td>Changes a sender's output.</td><td><strong>R2:</strong> <code>1</code> negative on activation, <code>2</code> positive on activation, <code>3</code> negative on deactivation, <code>4</code> positive on deactivation, <code>5</code> always off, <code>6</code> always on.</td></tr><tr><td><strong>10</strong></td><td><strong>Logic gate</strong></td><td>Uses receiver inputs to choose an output.</td><td><strong>R2:</strong> <code>1</code> OR, <code>2</code> AND, <code>3</code> NOT, <code>4</code> NAND, <code>5</code> NOR, <code>6</code> XOR, <code>7</code> XNOR.</td></tr><tr><td><strong>13</strong></td><td><strong>Debounce</strong></td><td>Prevents reuse after activation.</td><td><strong>R2:</strong> cooldown in seconds.</td></tr></tbody></table>
 
@@ -168,9 +169,9 @@ NOT is meant for a single input. See **Known gaps** for a note on how it behaves
 
 ***
 
-## Triggers
+### Triggers
 
-<table><thead><tr><th width="63">Wire</th><th>Friendly Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>6</strong></td><td><strong>Shoot gate</strong></td><td>Activates when shot. Melee does not activate it.</td><td><strong>Img:</strong> sound.</td></tr><tr><td><strong>7</strong></td><td><strong>Touch gate</strong></td><td>Activates when touched.</td><td><strong>R2:</strong> <code>1</code> step on, <code>2</code> step off, <code>3</code> both. <strong>Img:</strong> <code>0</code> anyone, <code>1</code> passive allowed, <code>2</code> players only, <code>3</code> passive only, <code>4</code> tools only, <code>5</code> non-passive humanoids only.</td></tr><tr><td><strong>17</strong></td><td><strong>Seated</strong> <em>(debug)</em></td><td>Activates when a player sits or leaves a seat. Place the texture directly on the seat.</td><td><strong>R2:</strong> <code>1</code> sits, <code>2</code> leaves, <code>3</code> either.</td></tr><tr><td><strong>18</strong></td><td><strong>Interact seat</strong> <em>(debug)</em></td><td>Place the texture directly on the seat.</td><td>Behavior needs confirmation.</td></tr></tbody></table>
+<table><thead><tr><th width="63">Wire</th><th>Friendly Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>6</strong></td><td><strong>Shoot gate</strong></td><td>Activates when shot. Melee does not activate it.</td><td><strong>Img:</strong> sound.</td></tr><tr><td><strong>7</strong></td><td><strong>Touch gate</strong></td><td>Activates when touched.</td><td><strong>R2:</strong> <code>1</code> step on, <code>2</code> step off, <code>3</code> both. <strong>Img:</strong> <code>0</code> anyone, <code>1</code> passive allowed, <code>2</code> players only, <code>3</code> passive only, <code>4</code> tools only, <code>5</code> non-passive humanoids only.</td></tr></tbody></table>
 
 {% hint style="info" %}
 **Touch gate filters:** Img `0` triggers for anything. `2` is players only, `4` is tools only, and `5` is non-passive humanoids only (no passive users or tools allowed).
@@ -178,7 +179,7 @@ NOT is meant for a single input. See **Known gaps** for a note on how it behaves
 
 ***
 
-## Cameras
+### Cameras
 
 <table><thead><tr><th width="63">Wire</th><th>Friendly Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>8</strong></td><td><strong>Monitor</strong></td><td>Lets players view same-color cameras. Its group needs at least two parts.</td><td>-</td></tr><tr><td><strong>9</strong></td><td><strong>Camera</strong></td><td>Connects to same-color monitors.</td><td><strong>R2:</strong> display order. <code>1</code> shows first.</td></tr></tbody></table>
 
@@ -186,9 +187,9 @@ Players interact with a monitor to flip through its cameras. Camera **R2: 1** al
 
 ***
 
-## Audio
+### Audio
 
-<table><thead><tr><th width="63">Wire</th><th>Friendly Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>14</strong></td><td><strong>Audio modification</strong></td><td>Changes sound behavior.</td><td><strong>Img:</strong> <code>1</code> looping, <code>2</code> playback speed, <code>3</code> volume, <code>4</code> playback range <em>(debug)</em>, <code>5</code> looping range <em>(debug)</em>, <code>6</code> fade-out distance <em>(debug)</em>. <strong>R2:</strong> speed or volume. <strong>O1/O2:</strong> range seconds or distances. Fade-out maximum: 200 studs.</td></tr><tr><td><strong>15</strong></td><td><strong>Sound effects</strong> <em>(debug)</em></td><td>Adds an effect to a sound.</td><td><strong>Img:</strong> <code>1</code> pitch shift, <code>2</code> distortion, <code>3</code> equalizer, <code>4</code> chorus. <strong>R2/O1/O2:</strong> effect-specific values.</td></tr><tr><td><strong>16</strong></td><td><strong>Effect priority</strong> <em>(debug)</em></td><td>Sets stacking priority for effects of the same type. Place it on the same brick as the effect.</td><td><strong>R2:</strong> priority number. Default: <code>0</code>.</td></tr></tbody></table>
+<table><thead><tr><th width="63">Wire</th><th>Friendly Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>14</strong></td><td><strong>Audio modification</strong></td><td>Changes sound behavior.</td><td><strong>Img:</strong> <code>1</code> looping, <code>2</code> playback speed, <code>3</code> volume. <strong>R2:</strong> speed or volume.</td></tr></tbody></table>
 
 #### Audio modification modes (wire 14)
 
@@ -198,26 +199,6 @@ Players interact with a monitor to flip through its cameras. Camera **R2: 1** al
 | `1` | Looping | The wire's state controls the audio. Activation plays it, deactivation stops it. |
 | `2` | Playback speed | **R2:** speed. |
 | `3` | Volume | **R2:** volume, `0` to `1`. |
-| `4` | Playback range *(debug)* | **O1:** start second. **O2:** end second. |
-| `5` | Looping range *(debug)* | **O1:** loop start second. **O2:** loop end second. |
-| `6` | Fade-out distance *(debug)* | **O1:** lower distance. **O2:** upper distance. Both capped at 200 studs. |
-
-#### Sound effect settings (wire 15)
-
-| Image ID | Effect      | Settings                                                                                               |
-| -------- | ----------- | ------------------------------------------------------------------------------------------------------ |
-| `1`      | Pitch shift | **R2:** octave, `0.5` to `2`.                                                                          |
-| `2`      | Distortion  | **R2:** level, above `0` up to `1`.                                                                    |
-| `3`      | Equalizer   | **R2:** low gain, `0` to `90`. **O1:** mid gain. **O2:** high gain. Mid and high range: `-80` to `10`. |
-| `4`      | Chorus      | **R2:** depth, `0` to `1`. **O1:** rate. **O2:** mix.                                                  |
-
-{% hint style="info" %}
-**Equalizer quirk:** low gain uses the same range as Roblox but shifted up by 80, so `0` to `90` here is the real range.
-{% endhint %}
-
-{% hint style="info" %}
-**Stacking effects:** you can add several effects of the same type to one sound by giving each a different **effect priority (16)**. Effects that share a priority modify the same effect, which is mostly useful for split effects like echo. Wire 16 must go on the **same brick** as the effect it controls, but it is optional (the default priority is `0`).
-{% endhint %}
 
 {% hint style="warning" %}
 Use playback speed responsibly. As **milda** put it:\
@@ -227,15 +208,7 @@ Use playback speed responsibly. As **milda** put it:\
 
 ***
 
-## Other
-
-<table><thead><tr><th width="63">Wire</th><th>Friendly Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>19</strong></td><td><strong>Toggler</strong> <em>(debug)</em></td><td>Switches lights and particle emitters.</td><td><strong>R2:</strong> <code>1</code> starts off, <code>2</code> starts on.</td></tr></tbody></table>
-
-The toggler affects **all** light types and particle emitters. Mode `1` is normal and starts disabled. Mode `2` is inverted and starts enabled.
-
-***
-
-## Build recipes
+### Build recipes
 
 Starter layouts pieced together from the rules above. Wire placement details can vary, so test each one in your plot.
 
@@ -279,6 +252,72 @@ Give two buttons the same sender color and give the door a receiver for each. Ad
 
 ***
 
+## Debug
+
+Everything in this section only works in the debug game: [Game - Roblox](https://www.roblox.com/games/6652350934/town-debug)
+
+Wires **15 to 19**, plus wire **14** with Img `4` to `6`, are available here. Everything from the **Live Game** section also works in debug. Features move to the main game over time, so check the latest update notes. This section reflects the 11/30/26 debug update.
+
+### Debug cheat sheet
+
+Every debug-only wire at a glance. Details for each one are in the sections below.
+
+| Wire | Name | Category | Needs |
+| ---- | ---- | -------- | ----- |
+| **14** | Audio modification | Audio | Img mode `4` to `6`, O1/O2 ranges |
+| **15** | Sound effects | Audio | Img effect, R2/O1/O2 |
+| **16** | Effect priority | Audio | R2 priority |
+| **17** | Seated | Trigger | R2 mode, on the seat |
+| **18** | Interact seat | Trigger | On the seat |
+| **19** | Toggler | Other | R2 `1` or `2` |
+
+***
+
+### Triggers
+
+<table><thead><tr><th width="63">Wire</th><th>Friendly Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>17</strong></td><td><strong>Seated</strong></td><td>Activates when a player sits or leaves a seat. Place the texture directly on the seat.</td><td><strong>R2:</strong> <code>1</code> sits, <code>2</code> leaves, <code>3</code> either.</td></tr><tr><td><strong>18</strong></td><td><strong>Interact seat</strong></td><td>Place the texture directly on the seat.</td><td>Behavior needs confirmation.</td></tr></tbody></table>
+
+***
+
+### Audio
+
+<table><thead><tr><th width="63">Wire</th><th>Friendly Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>14</strong></td><td><strong>Audio modification</strong></td><td>Changes sound behavior. Img <code>1</code> to <code>3</code> are in the Live Game section.</td><td><strong>Img:</strong> <code>4</code> playback range, <code>5</code> looping range, <code>6</code> fade-out distance. <strong>O1/O2:</strong> range seconds or distances. Fade-out maximum: 200 studs.</td></tr><tr><td><strong>15</strong></td><td><strong>Sound effects</strong></td><td>Adds an effect to a sound.</td><td><strong>Img:</strong> <code>1</code> pitch shift, <code>2</code> distortion, <code>3</code> equalizer, <code>4</code> chorus. <strong>R2/O1/O2:</strong> effect-specific values.</td></tr><tr><td><strong>16</strong></td><td><strong>Effect priority</strong></td><td>Sets stacking priority for effects of the same type. Place it on the same brick as the effect.</td><td><strong>R2:</strong> priority number. Default: <code>0</code>.</td></tr></tbody></table>
+
+#### Audio modification modes (wire 14)
+
+| Img | Mode | Settings |
+| --- | ---- | -------- |
+| `4` | Playback range | **O1:** start second. **O2:** end second. |
+| `5` | Looping range | **O1:** loop start second. **O2:** loop end second. |
+| `6` | Fade-out distance | **O1:** lower distance. **O2:** upper distance. Both capped at 200 studs. |
+
+#### Sound effect settings (wire 15)
+
+| Image ID | Effect      | Settings                                                                                               |
+| -------- | ----------- | ------------------------------------------------------------------------------------------------------ |
+| `1`      | Pitch shift | **R2:** octave, `0.5` to `2`.                                                                          |
+| `2`      | Distortion  | **R2:** level, above `0` up to `1`.                                                                    |
+| `3`      | Equalizer   | **R2:** low gain, `0` to `90`. **O1:** mid gain. **O2:** high gain. Mid and high range: `-80` to `10`. |
+| `4`      | Chorus      | **R2:** depth, `0` to `1`. **O1:** rate. **O2:** mix.                                                  |
+
+{% hint style="info" %}
+**Equalizer quirk:** low gain uses the same range as Roblox but shifted up by 80, so `0` to `90` here is the real range.
+{% endhint %}
+
+{% hint style="info" %}
+**Stacking effects:** you can add several effects of the same type to one sound by giving each a different **effect priority (16)**. Effects that share a priority modify the same effect, which is mostly useful for split effects like echo. Wire 16 must go on the **same brick** as the effect it controls, but it is optional (the default priority is `0`).
+{% endhint %}
+
+***
+
+### Other
+
+<table><thead><tr><th width="63">Wire</th><th>Friendly Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>19</strong></td><td><strong>Toggler</strong></td><td>Switches lights and particle emitters.</td><td><strong>R2:</strong> <code>1</code> starts off, <code>2</code> starts on.</td></tr></tbody></table>
+
+The toggler affects **all** light types and particle emitters. Mode `1` is normal and starts disabled. Mode `2` is inverted and starts enabled.
+
+***
+
 ## Troubleshooting
 
 Wire not doing anything? Check these in order:
@@ -289,21 +328,8 @@ Wire not doing anything? Check these in order:
 4. Do senders and receivers (or cameras and monitors) share the **same color**?
 5. Is **Transparency** set to `-500` on the wire texture?
 6. Does the monitor's group have at least **two parts**?
-7. Are you using a **debug** wire in the main game? Those only work on debug.
+7. Are you using a wire from the **Debug** section in the Live Game? Those only work in the debug game.
 8. Is a **debounce** cooldown still running?
-
-***
-
-## Main game vs debug
-
-| Feature | Where |
-| ------- | ----- |
-| Wires 1 to 13 | Main game |
-| Wire 14, Img `1` to `3` | Main game |
-| Wire 14, Img `4` to `6` | Debug |
-| Wires 15 to 19 | Debug |
-
-This reflects the 11/30/26 debug update. Features move to the main game over time, so check the latest update notes.
 
 ***
 
