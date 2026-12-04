@@ -50,7 +50,9 @@ This guide may be a little behind, as it is managed by a single person (me, [par
 
 Doors that slide. Buttons that actually do things. Security cameras, jumpscare sounds, logic puzzles. All of it runs on **wires**, and a wire is just a **texture placed on a part**. The texture's settings decide what the part does.
 
-New here? Read **Quick start** and **Circuit rules**, then jump to whatever you want to build. This guide is split into two sections: **Live Game** (the main game) and **Debug** (the debug game). Already wiring? Each section has a **Cheat sheet** with every wire on one page.
+New here? Read [Quick start](./#quick-start) and [Circuit rules](./#circuit-rules), then jump to whatever you want to build. This guide is split into [Live Game](./#live-game) and [Debug](./#debug). Already wiring? Each section has a cheat sheet with every wire on one page.
+
+**Jump to:** [Quick start](./#quick-start) · [Circuit rules](./#circuit-rules) · [Live Game](./#live-game) · [Build recipes](./#build-recipes) · [Debug](./#debug) · [Troubleshooting](./#troubleshooting) · [Known gaps](./#known-gaps)
 
 {% hint style="info" %}
 **Settings shorthand:**
@@ -112,7 +114,7 @@ Every circuit needs a **Start (1)** and **End (2)** wire, including **Transmitte
 
 Everything in this section works in the main game: [town - Roblox](https://www.roblox.com/games/4991214437/town)
 
-Wires **1 to 13**, plus wire **14** with Img `1` to `3`, are available here. For everything else, see the **Debug** section.
+Wires **1 to 13**, plus wire **14** with Img `1` to `3`, are available here. For everything else, see [Debug](./#debug).
 
 ### Live Game cheat sheet
 
@@ -188,7 +190,7 @@ Logic gates take receiver inputs (**a** and **b**) and decide the output. The ou
 | `6` | XOR  | a or b, not both | exactly one input is on  |
 | `7` | XNOR | opposite of XOR  | both on or both off      |
 
-NOT is meant for a single input. See **Known gaps** for a note on how it behaves with more than one.
+NOT is meant for a single input. See [Known gaps](./#known-gaps) for a note on how it behaves with more than one.
 
 </details>
 
@@ -281,7 +283,7 @@ Give two buttons the same sender color and give the door a receiver for each. Ad
 
 Everything in this section only works in the debug game: [Game - Roblox](https://www.roblox.com/games/6652350934/town-debug)
 
-Wires **15 to 19**, plus wire **14** with Img `4` to `6`, are available here. Everything from the **Live Game** section also works in debug. Features move to the main game over time, so check the latest update notes. This section reflects the 11/30/26 debug update.
+Wires **15 to 19**, plus wire **14** with Img `4` to `6`, are available here. Everything from [Live Game](./#live-game) also works in debug. Features move to the main game over time, so check the latest update notes. This section reflects the 11/30/26 debug update.
 
 ### Debug cheat sheet
 
@@ -306,7 +308,7 @@ Every debug-only wire at a glance. Details for each one are in the sections belo
 
 ### Audio
 
-<table><thead><tr><th width="63">Wire</th><th>Friendly Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>14</strong></td><td><strong>Audio modification</strong></td><td>Changes sound behavior. Img <code>1</code> to <code>3</code> are in the Live Game section.</td><td><strong>Img:</strong> <code>4</code> playback range, <code>5</code> looping range, <code>6</code> fade-out distance. <strong>O1/O2:</strong> range seconds or distances. Fade-out maximum: 200 studs.</td></tr><tr><td><strong>15</strong></td><td><strong>Sound effects</strong></td><td>Adds an effect to a sound.</td><td><strong>Img:</strong> <code>1</code> pitch shift, <code>2</code> distortion, <code>3</code> equalizer, <code>4</code> chorus. <strong>R2/O1/O2:</strong> effect-specific values.</td></tr><tr><td><strong>16</strong></td><td><strong>Effect priority</strong></td><td>Sets stacking priority for effects of the same type. Place it on the same brick as the effect.</td><td><strong>R2:</strong> priority number. Default: <code>0</code>.</td></tr></tbody></table>
+<table><thead><tr><th width="63">Wire</th><th>Friendly Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>14</strong></td><td><strong>Audio modification</strong></td><td>Changes sound behavior. Img <code>1</code> to <code>3</code> are in <a href="./#audio">Live Game audio</a>.</td><td><strong>Img:</strong> <code>4</code> playback range, <code>5</code> looping range, <code>6</code> fade-out distance. <strong>O1/O2:</strong> range seconds or distances. Fade-out maximum: 200 studs.</td></tr><tr><td><strong>15</strong></td><td><strong>Sound effects</strong></td><td>Adds an effect to a sound.</td><td><strong>Img:</strong> <code>1</code> pitch shift, <code>2</code> distortion, <code>3</code> equalizer, <code>4</code> chorus. <strong>R2/O1/O2:</strong> effect-specific values.</td></tr><tr><td><strong>16</strong></td><td><strong>Effect priority</strong></td><td>Sets stacking priority for effects of the same type. Place it on the same brick as the effect.</td><td><strong>R2:</strong> priority number. Default: <code>0</code>.</td></tr></tbody></table>
 
 #### Audio modification modes (wire 14)
 
@@ -353,7 +355,7 @@ Wire not doing anything? Check these in order:
 4. Do senders and receivers (or cameras and monitors) share the **same color**?
 5. Is **Transparency** set to `-500` on the wire texture?
 6. Does the monitor's group have at least **two parts**?
-7. Are you using a wire from the **Debug** section in the Live Game? Those only work in the debug game.
+7. Are you using a wire from [Debug](./#debug) in Live Game? Those wires only work in the debug game.
 8. Is a **debounce** cooldown still running?
 9. Is the plot **already wired**? If so, nothing will change on live wires that are selected.
 
