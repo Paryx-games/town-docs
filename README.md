@@ -60,7 +60,7 @@ New here? Read [Requirements](./#requirements), [Quick start](./#quick-start) an
 
 Everything is set in the F3X Texture Tool. **The image below is the most useful reference in this guide, so keep it in mind for every wire you place.**
 
-<div align="left"><figure><img src=".gitbook/assets/Untitled-2026-12-03-1630.png" alt="The F3X Texture Tool with Image ID (Img), Repeat (R1, R2) and Offset (O1, O2) boxes labelled"><figcaption>The F3X Texture Tool. Mode must be Texture and Transparency must be -500 (500 also works). The texture color does not matter.</figcaption></figure></div>
+<div align="left"><figure><img src=".gitbook/assets/Untitled-2026-12-03-1630.png" alt="The F3X Texture Tool with Image ID (Img), Repeat (R1, R2) and Offset (O1, O2) boxes labelled"><figcaption><p>The F3X Texture Tool. Mode must be Texture and Transparency must be -500 (500 also works). The texture color does not matter.</p></figcaption></figure></div>
 
 * **R1** is the **wire number**. The **Wire (R1)** column in every table is the value you type into the first Repeat box.
 * **R2** is the wire's setting, such as a time, an order or a mode.
@@ -103,13 +103,13 @@ Select every circuit part and press `Shift + G`. Type `!wc` to enable wiring. Ty
 
 Editing a circuit? Always run `!uwc` first, make your changes, then run `!wc` again.
 
-| Action                            | Command or shortcut      |
-| --------------------------------- | ------------------------ |
-| Apply wiring                      | `!wc`                    |
-| Remove wiring                     | `!uwc`                   |
-| Group selected parts              | `Shift/Ctrl + G`         |
-| Ungroup selected group            | `Shift/Ctrl + U`         |
-| Select group or part in the group | `Shift/Ctrl + T`         |
+| Action                            | Command or shortcut |
+| --------------------------------- | ------------------- |
+| Apply wiring                      | `!wc`               |
+| Remove wiring                     | `!uwc`              |
+| Group selected parts              | `Shift/Ctrl + G`    |
+| Ungroup selected group            | `Shift/Ctrl + U`    |
+| Select group or part in the group | `Shift/Ctrl + T`    |
 
 ***
 
@@ -133,22 +133,22 @@ Wires **1 to 13**, plus wire **14** with Img `1` to `3`, are available here. For
 
 Every Main Game wire at a glance. Details for each one are in the sections below.
 
-| Wire (R1) | Name               | Category | Needs                         |
-| --------- | ------------------ | -------- | ----------------------------- |
-| **1**     | Start position     | Movement | R2 time, Img sound            |
-| **2**     | End position       | Movement | R2 time, Img sound            |
-| **3**     | Sender             | Signals  | R2 order                      |
-| **4**     | Receiver           | Signals  | R2 order                      |
-| **5**     | Force gate         | Signals  | R2 mode `1` to `6`, Img mode  |
-| **6**     | Shoot gate         | Trigger  | Img sound                     |
-| **7**     | Touch gate         | Trigger  | R2 mode, Img filter           |
-| **8**     | Monitor            | Cameras  | Same color as cameras         |
-| **9**     | Camera             | Cameras  | R2 display order              |
-| **10**    | Logic gate         | Signals  | R2 gate `1` to `7`, Img mode  |
-| **11**    | Easing style       | Movement | R2 curve, Img when it applies |
+| Wire (R1) | Name               | Category | Needs                              |
+| --------- | ------------------ | -------- | ---------------------------------- |
+| **1**     | Start position     | Movement | R2 time, Img sound                 |
+| **2**     | End position       | Movement | R2 time, Img sound                 |
+| **3**     | Sender             | Signals  | R2 order                           |
+| **4**     | Receiver           | Signals  | R2 order                           |
+| **5**     | Force gate         | Signals  | R2 mode `1` to `6`, Img mode       |
+| **6**     | Shoot gate         | Trigger  | Img sound                          |
+| **7**     | Touch gate         | Trigger  | R2 mode, Img filter                |
+| **8**     | Monitor            | Cameras  | Same color as cameras              |
+| **9**     | Camera             | Cameras  | R2 display order                   |
+| **10**    | Logic gate         | Signals  | R2 gate `1` to `7`, Img mode       |
+| **11**    | Easing style       | Movement | R2 curve, Img when it applies      |
 | **12**    | Easing direction   | Movement | R2 `1` to `3`, Img when it applies |
-| **13**    | Debounce           | Signals  | R2 cooldown (seconds)         |
-| **14**    | Audio modification | Audio    | Img mode `1` to `3`, R2 value |
+| **13**    | Debounce           | Signals  | R2 cooldown (seconds)              |
+| **14**    | Audio modification | Audio    | Img mode `1` to `3`, R2 value      |
 
 ***
 
@@ -215,8 +215,8 @@ Normally a force gate reacts to its sender turning on or off, and **R2** picks t
 | --- | ---------------------------------------------------------------------------- | ------------------------------------------------------------------- |
 | `1` | When the state changes, sends negative as a forcing signal.                  | The door closes whenever the sender changes state.                  |
 | `2` | When the state changes, sends positive as a forcing signal.                  | The door opens whenever the sender changes state.                   |
-| `3` | When the state does not change, sends negative as a forcing signal.         | The door closes when the sender's state stays the same.             |
-| `4` | When the state does not change, sends positive as a forcing signal.         | The door opens when the sender's state stays the same.              |
+| `3` | When the state does not change, sends negative as a forcing signal.          | The door closes when the sender's state stays the same.             |
+| `4` | When the state does not change, sends positive as a forcing signal.          | The door opens when the sender's state stays the same.              |
 | `5` | When the state changes, sends the current state as a forcing signal.         | The receiver copies the sender's new state.                         |
 | `6` | When the state does not change, sends the current state as a forcing signal. | The receiver copies the sender's state even when it did not change. |
 | `7` | When the state changes, sends a non-forcing signal.                          | A normal signal is sent only when the state changes.                |
@@ -232,15 +232,15 @@ The difference between the two modes: the normal modes (Img blank) react to the 
 
 Logic gates take receiver inputs and decide the output. The output can also move the group.
 
-| R2  | Gate | Output is ON when                                  |
-| --- | ---- | -------------------------------------------------- |
-| `1` | OR   | at least one input is on                           |
-| `2` | AND  | all inputs are on                                  |
-| `3` | NOT  | the input is off (single input only)               |
-| `4` | NAND | only one input is on, or none are                  |
-| `5` | NOR  | none of the inputs are on                          |
-| `6` | XOR  | either input is on, but not both                   |
-| `7` | XNOR | both inputs are the same                           |
+| R2  | Gate | Output is ON when                    |
+| --- | ---- | ------------------------------------ |
+| `1` | OR   | at least one input is on             |
+| `2` | AND  | all inputs are on                    |
+| `3` | NOT  | the input is off (single input only) |
+| `4` | NAND | only one input is on, or none are    |
+| `5` | NOR  | none of the inputs are on            |
+| `6` | XOR  | either input is on, but not both     |
+| `7` | XNOR | both inputs are the same             |
 
 NOT can only have **one** input receiver. For example, an XOR gate with one active red input turns on. If a second, yellow input also turns on, the XOR gate turns off.
 
@@ -285,12 +285,12 @@ Players interact with a monitor to flip through its cameras. Camera **R2: 1** al
 
 <table><thead><tr><th width="90">Wire (R1)</th><th>Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>14</strong></td><td><strong>Audio modification</strong></td><td>Changes the sound played by Start and End. Needs Start and End in the same group.</td><td><strong>Img:</strong> <code>1</code> looping, <code>2</code> playback speed, <code>3</code> volume. <strong>R2:</strong> speed or volume.</td></tr></tbody></table>
 
-| Img | Mode           | Settings                                                                                |
-| --- | -------------- | --------------------------------------------------------------------------------------- |
-| `0` | Nothing        | No change.                                                                              |
-| `1` | Looping        | Activation plays the audio, deactivation stops it. R2 is not used.                      |
-| `2` | Playback speed | **R2:** speed multiplier. `2` is twice as fast and `0.5` is half as fast.               |
-| `3` | Volume         | **R2:** volume, `0` to `1`. Decimals such as `0.5` work.                                |
+| Img | Mode           | Settings                                                                  |
+| --- | -------------- | ------------------------------------------------------------------------- |
+| `0` | Nothing        | No change.                                                                |
+| `1` | Looping        | Activation plays the audio, deactivation stops it. R2 is not used.        |
+| `2` | Playback speed | **R2:** speed multiplier. `2` is twice as fast and `0.5` is half as fast. |
+| `3` | Volume         | **R2:** volume, `0` to `1`. Decimals such as `0.5` work.                  |
 
 Use playback speed responsibly. As **milda** put it:
 
@@ -302,7 +302,9 @@ Use playback speed responsibly. As **milda** put it:
 
 Nested wiring means putting one wired group inside another. It is how you move an object in more than one direction, build movement with several stages or durations, and attach moving parts to other moving parts. Building Tools have nested grouping by default. Wiring uses it together with the wiring system.
 
-For example, if two parts are grouped and that group is grouped with two more parts, ungrouping the outer group gives you two single parts and the original inner group. There is a [video tutorial on nested wiring](https://youtu.be/W_00a07GvDA).
+For example, if two parts are grouped and that group is grouped with two more parts, ungrouping the outer group gives you two single parts and the original inner group. There is a video tutorial below on nested wiring made by [LocalGaming](https://www.youtube.com/channel/UCKSKpGLMqJW-733QYClt1Hw).
+
+{% embed url="https://youtu.be/W_00a07GvDA" %}
 
 ***
 
@@ -399,12 +401,12 @@ Since the 12/03/26 update, wires 17 to 19 move along with the non-wire parts in 
 
 #### Sound effect settings (wire 15)
 
-| Img | Effect      | Settings                                                                                                |
-| --- | ----------- | ------------------------------------------------------------------------------------------------------- |
-| `1` | Pitch shift | **R2:** octave, `0.5` to `2`.                                                                           |
-| `2` | Distortion  | **R2:** level, above `0` up to `1`.                                                                     |
-| `3` | Equalizer   | **R2:** low gain, `0` to `90`. **O1:** mid gain. **O2:** high gain. Mid and high range: `-80` to `10`.  |
-| `4` | Chorus      | **R2:** depth, `0` to `1`. **O1:** rate. **O2:** mix. See [Known gaps](./#known-gaps) for the ranges.   |
+| Img | Effect      | Settings                                                                                               |
+| --- | ----------- | ------------------------------------------------------------------------------------------------------ |
+| `1` | Pitch shift | **R2:** octave, `0.5` to `2`.                                                                          |
+| `2` | Distortion  | **R2:** level, above `0` up to `1`.                                                                    |
+| `3` | Equalizer   | **R2:** low gain, `0` to `90`. **O1:** mid gain. **O2:** high gain. Mid and high range: `-80` to `10`. |
+| `4` | Chorus      | **R2:** depth, `0` to `1`. **O1:** rate. **O2:** mix. See [Known gaps](./#known-gaps) for the ranges.  |
 
 **Equalizer note:** low gain uses the same range as Roblox but shifted up by 80, so `0` to `90` here is the real range.
 
@@ -451,22 +453,22 @@ Wire not doing anything? Check these in order:
 
 Put one of these decals on a wire part to tell wires apart at a glance. Paste the decal ID into the Decal tool or open the link.
 
-| Wire (R1) | Name               | Decal ID             | Link                                                                 |
-| --------- | ------------------ | -------------------- | -------------------------------------------------------------------- |
-| **1**     | Start position     | `79765346106601`     | [Open](https://create.roblox.com/store/asset/79765346106601)         |
-| **2**     | End position       | `103645345883761`    | [Open](https://create.roblox.com/store/asset/103645345883761)        |
-| **3**     | Sender             | `102828242800067`    | [Open](https://create.roblox.com/store/asset/102828242800067)        |
-| **4**     | Receiver           | `134089047080944`    | [Open](https://create.roblox.com/store/asset/134089047080944)        |
-| **5**     | Force gate         | `134048666977672`    | [Open](https://create.roblox.com/store/asset/134048666977672)        |
-| **6**     | Shoot gate         | `81606988861899`     | [Open](https://create.roblox.com/store/asset/81606988861899)         |
-| **7**     | Touch gate         | `125542309936639`    | [Open](https://create.roblox.com/store/asset/125542309936639)        |
-| **8**     | Monitor            | `132109736963711`    | [Open](https://create.roblox.com/store/asset/132109736963711)        |
-| **9**     | Camera             | `108993688506502`    | [Open](https://create.roblox.com/store/asset/108993688506502)        |
-| **10**    | Logic gate         | `138110247184864`    | [Open](https://create.roblox.com/store/asset/138110247184864)        |
-| **11**    | Easing style       | `78105067137619`     | [Open](https://create.roblox.com/store/asset/78105067137619)         |
-| **12**    | Easing direction   | `126147538258589`    | [Open](https://create.roblox.com/store/asset/126147538258589)        |
-| **13**    | Debounce           | `93937491303865`     | [Open](https://create.roblox.com/store/asset/93937491303865)         |
-| **14**    | Audio modification | `113499416380188`    | [Open](https://create.roblox.com/store/asset/113499416380188)        |
+| Wire (R1) | Name               | Decal ID          | Link                                                          |
+| --------- | ------------------ | ----------------- | ------------------------------------------------------------- |
+| **1**     | Start position     | `79765346106601`  | [Open](https://create.roblox.com/store/asset/79765346106601)  |
+| **2**     | End position       | `103645345883761` | [Open](https://create.roblox.com/store/asset/103645345883761) |
+| **3**     | Sender             | `102828242800067` | [Open](https://create.roblox.com/store/asset/102828242800067) |
+| **4**     | Receiver           | `134089047080944` | [Open](https://create.roblox.com/store/asset/134089047080944) |
+| **5**     | Force gate         | `134048666977672` | [Open](https://create.roblox.com/store/asset/134048666977672) |
+| **6**     | Shoot gate         | `81606988861899`  | [Open](https://create.roblox.com/store/asset/81606988861899)  |
+| **7**     | Touch gate         | `125542309936639` | [Open](https://create.roblox.com/store/asset/125542309936639) |
+| **8**     | Monitor            | `132109736963711` | [Open](https://create.roblox.com/store/asset/132109736963711) |
+| **9**     | Camera             | `108993688506502` | [Open](https://create.roblox.com/store/asset/108993688506502) |
+| **10**    | Logic gate         | `138110247184864` | [Open](https://create.roblox.com/store/asset/138110247184864) |
+| **11**    | Easing style       | `78105067137619`  | [Open](https://create.roblox.com/store/asset/78105067137619)  |
+| **12**    | Easing direction   | `126147538258589` | [Open](https://create.roblox.com/store/asset/126147538258589) |
+| **13**    | Debounce           | `93937491303865`  | [Open](https://create.roblox.com/store/asset/93937491303865)  |
+| **14**    | Audio modification | `113499416380188` | [Open](https://create.roblox.com/store/asset/113499416380188) |
 
 ***
 
