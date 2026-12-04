@@ -283,7 +283,7 @@ Give two buttons the same sender color and give the door a receiver for each. Ad
 
 Everything in this section only works in the debug game: [Game - Roblox](https://www.roblox.com/games/6652350934/town-debug)
 
-Wires **15 to 19**, plus wire **14** with Img `4` to `6`, are available here. Everything from [Live Game](./#live-game) also works in debug. Features move to the main game over time, so check the latest update notes. This section reflects the 11/30/26 debug update.
+Wires **15 to 19**, plus wire **14** with Img `4` to `6`, are available here. Everything from [Live Game](./#live-game) also works in debug. Features move to the main game over time, so check the latest update notes. This section reflects the 12/03/26 debug update.
 
 ### Debug cheat sheet
 
@@ -295,28 +295,32 @@ Every debug-only wire at a glance. Details for each one are in the sections belo
 | **15** | Sound effects      | Audio    | Img effect, R2/O1/O2              |
 | **16** | Effect priority    | Audio    | R2 priority                       |
 | **17** | Seated             | Trigger  | R2 mode, on the seat              |
-| **18** | Interact seat      | Trigger  | On the seat                       |
+| **18** | Interact seat      | Trigger  | Seat (not strictly required)      |
 | **19** | Toggler            | Other    | R2 `1` or `2`                     |
 
 ***
 
 ### Triggers
 
-<table><thead><tr><th width="63">Wire</th><th>Friendly Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>17</strong></td><td><strong>Seated</strong></td><td>Activates when a player sits or leaves a seat. Place the texture directly on the seat.</td><td><strong>R2:</strong> <code>1</code> sits, <code>2</code> leaves, <code>3</code> either.</td></tr><tr><td><strong>18</strong></td><td><strong>Interact seat</strong></td><td>Place the texture directly on the seat.</td><td>Behavior needs confirmation.</td></tr></tbody></table>
+<table><thead><tr><th width="63">Wire</th><th>Friendly Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>17</strong></td><td><strong>Seated</strong></td><td>Activates when a player sits or leaves a seat. Place the texture directly on the seat.</td><td><strong>R2:</strong> <code>1</code> sits, <code>2</code> leaves, <code>3</code> either.</td></tr><tr><td><strong>18</strong></td><td><strong>Interact seat</strong></td><td>Works with seats. It no longer needs to be applied directly to a seat.</td><td>What it does on activation needs confirmation.</td></tr></tbody></table>
+
+{% hint style="info" %}
+**Wires 17 to 19 move with the group.** Since the 12/03/26 update, these wires move along with the non-wire parts in their group.
+{% endhint %}
 
 ***
 
 ### Audio
 
-<table><thead><tr><th width="63">Wire</th><th>Friendly Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>14</strong></td><td><strong>Audio modification</strong></td><td>Changes sound behavior. Img <code>1</code> to <code>3</code> are in <a href="./#audio">Live Game audio</a>.</td><td><strong>Img:</strong> <code>4</code> playback range, <code>5</code> looping range, <code>6</code> fade-out distance. <strong>O1/O2:</strong> range seconds or distances. Fade-out maximum: 200 studs.</td></tr><tr><td><strong>15</strong></td><td><strong>Sound effects</strong></td><td>Adds an effect to a sound.</td><td><strong>Img:</strong> <code>1</code> pitch shift, <code>2</code> distortion, <code>3</code> equalizer, <code>4</code> chorus. <strong>R2/O1/O2:</strong> effect-specific values.</td></tr><tr><td><strong>16</strong></td><td><strong>Effect priority</strong></td><td>Sets stacking priority for effects of the same type. Place it on the same brick as the effect.</td><td><strong>R2:</strong> priority number. Default: <code>0</code>.</td></tr></tbody></table>
+<table><thead><tr><th width="63">Wire</th><th>Friendly Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>14</strong></td><td><strong>Audio modification</strong></td><td>Changes sound behavior. Img <code>1</code> to <code>3</code> are in <a href="./#audio">Live Game audio</a>.</td><td><strong>Img:</strong> <code>4</code> playback range, <code>5</code> looping range, <code>6</code> rolloff distance. <strong>O1/O2:</strong> range seconds or distances. Rolloff maximum: 200 studs.</td></tr><tr><td><strong>15</strong></td><td><strong>Sound effects</strong></td><td>Adds an effect to a sound.</td><td><strong>Img:</strong> <code>1</code> pitch shift, <code>2</code> distortion, <code>3</code> equalizer, <code>4</code> chorus. <strong>R2/O1/O2:</strong> effect-specific values.</td></tr><tr><td><strong>16</strong></td><td><strong>Effect priority</strong></td><td>Sets stacking priority for effects of the same type. Place it on the same brick as the effect.</td><td><strong>R2:</strong> priority number. Default: <code>0</code>.</td></tr></tbody></table>
 
 #### Audio modification modes (wire 14)
 
-| Img | Mode              | Settings                                                                  |
-| --- | ----------------- | ------------------------------------------------------------------------- |
-| `4` | Playback range    | **O1:** start second. **O2:** end second.                                 |
-| `5` | Looping range     | **O1:** loop start second. **O2:** loop end second.                       |
-| `6` | Fade-out distance | **O1:** lower distance. **O2:** upper distance. Both capped at 200 studs. |
+| Img | Mode             | Settings                                                                  |
+| --- | ---------------- | ------------------------------------------------------------------------- |
+| `4` | Playback range   | **O1:** start second. **O2:** end second.                                 |
+| `5` | Looping range    | **O1:** loop start second. **O2:** loop end second.                       |
+| `6` | Rolloff distance | **O1:** lower distance. **O2:** upper distance. Both capped at 200 studs. |
 
 #### Sound effect settings (wire 15)
 
@@ -341,7 +345,7 @@ Every debug-only wire at a glance. Details for each one are in the sections belo
 
 <table><thead><tr><th width="63">Wire</th><th>Friendly Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>19</strong></td><td><strong>Toggler</strong></td><td>Switches lights and particle emitters.</td><td><strong>R2:</strong> <code>1</code> starts off, <code>2</code> starts on.</td></tr></tbody></table>
 
-The toggler affects **all** light types and particle emitters. Mode `1` is normal and starts disabled. Mode `2` is inverted and starts enabled.
+The toggler affects **all** light types and particle emitters. Mode `1` is normal and starts disabled. Mode `2` is inverted and starts enabled. Like wires 17 and 18, it moves with the non-wire parts in its group.
 
 ***
 
@@ -363,10 +367,10 @@ Wire not doing anything? Check these in order:
 
 ## Known gaps
 
-* Force gate **Img** values `1` and `2`, plus logic gate **Img** value `1`, need descriptions.
+* Force gate **Img** values `1` and `2`, plus logic gate **Img** value `1`, need descriptions. The wiki names them Wire Interruption Mode, Change in State Mode and Multi-Bitwise Mode, but does not explain what they do.
 * The NOT gate input behavior conflicts between source notes. One says it only supports a single input. Another says it randomly inverts one of several receiver inputs.
 * Chorus rate and mix ranges may be reversed. The update notes list rate as `0` to `1` and mix as `0` to `20`, which is the opposite of how Roblox defines them.
-* Wire **18** needs a description.
+* Wire **18** needs a description of what it does when activated, and which seat it targets.
 
 ***
 
