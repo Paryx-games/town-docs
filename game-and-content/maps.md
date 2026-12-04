@@ -1,7 +1,7 @@
 ---
 description: All the maps available in private servers with commands
 icon: map
-cover: .gitbook/assets/image (8).png
+cover: ../.gitbook/assets/image (8).png
 coverY: 0
 layout:
   width: wide
@@ -50,7 +50,7 @@ The default map that is loaded in automatically in public servers & private serv
 
 `!lm default`
 
-<div data-with-frame="true"><figure><img src=".gitbook/assets/image.png" alt=""><figcaption></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure></div>
 
 ***
 
@@ -60,7 +60,7 @@ An empty baseplate, like in Roblox studio.
 
 `!lm baseplate`&#x20;
 
-<div data-with-frame="true"><figure><img src=".gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure></div>
 
 ***
 
@@ -72,7 +72,7 @@ There is also a hidden post-it note in the shipping container being carried by t
 
 `!lm office`
 
-<div data-with-frame="true"><figure><img src=".gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure></div>
 
 <div><figure><img src="https://static.wikia.nocookie.net/roblox-town/images/0/0a/Hidden_Post-it.png/revision/latest/scale-to-width-down/180?cb=20260724194416" alt="" width="563"><figcaption><p>Hidden post-it note</p></figcaption></figure> <figure><img src="https://static.wikia.nocookie.net/roblox-town/images/a/a5/AMongoose.png/revision/latest/scale-to-width-down/518?cb=20260120013446" alt="" width="375"><figcaption><p>Mongoose reference note</p></figcaption></figure></div>
 
@@ -84,7 +84,7 @@ A dark and musky swamp.
 
 `!lm swamp`
 
-<div data-with-frame="true"><figure><img src=".gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure></div>
 
 ***
 
@@ -94,7 +94,7 @@ Based off of the Garry's Mod map [gm\_flatgrass](https://gmod.fandom.com/wiki/Fl
 
 `!lm flattywoods`
 
-<div data-with-frame="true"><figure><img src=".gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure></div>
 
 ***
 
@@ -104,7 +104,7 @@ A scary red forest with withered trees. The center contains a glowing large Jack
 
 `!lm halloween`
 
-<div data-with-frame="true"><figure><img src=".gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure></div>
 
 ***
 
@@ -114,7 +114,7 @@ A scary red forest with withered trees. The center contains a glowing large Jack
 
 `!lm towns`
 
-<div data-with-frame="true"><figure><img src=".gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure></div>
 
 ***
 
@@ -124,7 +124,7 @@ A Capture the Flag battle map with a red and blue side floating in the void
 
 `!lm castles`
 
-<div data-with-frame="true"><figure><img src=".gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure></div>
+<div data-with-frame="true"><figure><img src="../.gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure></div>
 
 ***
 
