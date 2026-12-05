@@ -1,8 +1,9 @@
 ---
 description: Build amazing plots, bases, houses and more!
 icon: hammer
-coverY: 0
-coverHeight: 351
+cover: ../.gitbook/assets/image (20).png
+coverY: -32.580357142857146
+coverHeight: 480
 layout:
   width: default
   cover:
@@ -31,21 +32,19 @@ layout:
 
 # Building guide
 
-<figure><img src=".gitbook/assets/BuildingTools.png" alt=""><figcaption><p>The world is DOOMED.</p></figcaption></figure>
-
 Got a plot and a head full of ideas? This guide walks you from your very first part to a finished base. You'll learn how to claim a plot, use the building tools, make your build look good, and keep it safe.
 
 Building in Town runs on **Building Tools**, a gear based on the open source F3X suite. You'll also hear it called _Btools_ or just _F3X_. If you've used it in other Roblox games, you'll feel right at home.
 
 {% hint style="info" %}
-Looking for commands like saving, rotating or trusting friends? Those live in [Plot commands](commands.md).
+Looking for plot, save, and mesh commands? See [#building-and-plot-commands](../game-content/commands.md#building-and-plot-commands "mention").
 {% endhint %}
 
 ## Before you start
 
 To use Building Tools you need **all three** of these:
 
-* An e-mail verified Roblox account
+* An email verified Roblox account
 * One hour of total play time (buying any gamepass skips this)
 * Membership in the [Hapless Studios](https://www.roblox.com/communities/5502618/Hapless-Studios) Roblox community
 
@@ -66,15 +65,15 @@ Do that a few times and you've got walls, a floor and a roof. Everything else in
 
 Your plot is your build space. Stay inside it.
 
-| Thing | Value |
-| --- | --- |
-| Width | 99x99 studs |
+| Thing  | Value                                                                                                           |
+| ------ | --------------------------------------------------------------------------------------------------------------- |
+| Width  | 99x99 studs                                                                                                     |
 | Height | 100 studs (200 with the [Building Tools+](https://www.roblox.com/game-pass/676660110/Building-Tools+) gamepass) |
 
 You can invite friends to build with you using plot trust. Trusted players can build but **cannot wire or unwire**. That's owner only.
 
 {% hint style="warning" %}
-You're responsible for what trusted players build. If they break the game's rules, it's on you unless you can prove it was them. Only trust people you actually trust. Details are in [Plot commands](commands.md#plot-trust).
+You're responsible for what trusted players build. If they break the game's rules, it's on you unless you can prove it was them. Only trust people you actually trust.
 {% endhint %}
 
 ## The big three: Move, Resize, Rotate
@@ -125,23 +124,17 @@ Hold **R** while using Move, Resize or Rotate to snap to other parts. It's the c
 * **Rotate** - moves the pivot onto another part's corner or edge
 * **Paint** - turns into a colorpicker that copies another part's color
 
-<figure><img src=".gitbook/assets/F3Xmovesnapex.gif" alt="Snapping used with the Move tool to automatically align two colored bricks."><figcaption><p>Snapping with Move to line up two bricks.</p></figcaption></figure>
-
-<figure><img src=".gitbook/assets/F3Xscalesnapex.gif" alt="Snapping used with the Scale tool to align two large colored bricks."><figcaption><p>Snapping with Resize to make one brick meet another.</p></figcaption></figure>
-
-<figure><img src=".gitbook/assets/F3Xrotatesnapex.gif" alt="Snapping used with the Rotate tool to rotate a colored brick around another's axis."><figcaption><p>Snapping with Rotate to pivot around another brick.</p></figcaption></figure>
-
 ## Making it look good
 
 Once the shapes are in, these tools handle the look.
 
-| Tool | Key | Use it to |
-| --- | --- | --- |
-| Paint | `V` | Pick a color from the presets or the slider |
-| Material | `N` | Set the material, cast shadow, transparency and reflectance |
-| Surface | `B` | Change a part's SurfaceType |
-| Texture | `G` | Add Decals and Textures |
-| Mesh | `H` | Add SpecialMeshes to a part |
+| Tool     | Key | Use it to                                                                         |
+| -------- | --- | --------------------------------------------------------------------------------- |
+| Paint    | `V` | Pick a color from the presets or the slider                                       |
+| Material | `N` | Set the material, cast shadow, transparency and reflectance                       |
+| Surface  | `B` | Change a part's SurfaceType                                                       |
+| Texture  | `G` | Add Decals and Textures                                                           |
+| Mesh     | `H` | Add SpecialMeshes to a part                                                       |
 | Lighting | `U` | Add SpotLights, PointLights and SurfaceLights, with custom color, angle and range |
 
 {% hint style="warning" %}
@@ -152,7 +145,7 @@ Lots of meshes can cause lag, and that's a Roblox limitation. Players can also t
 
 * **New Part (`J`)** - the shapes available are Normal, Truss, Wedge, Corner, Cylinder, Ball, Seat, Vehicle Seat and Spawn.
 * **Collision (`K`)** - turn collision off on parts players should walk through, or back on for solid ones.
-* **Wiring** - add power and logic to your build. See the [wiring page](https://roblox-town.fandom.com/wiki/Wiring). Only the plot owner can wire.
+* **Wiring** - add power and logic to your build. See the [wiring-guide.md](wiring-guide.md "mention"). Only the plot owner can wire.
 
 {% hint style="info" %}
 You won't find the Anchor or Weld tools from other F3X versions. Parts are anchored for you, and welding isn't really needed in Town.
@@ -162,16 +155,16 @@ You won't find the Anchor or Weld tools from other F3X versions. Parts are ancho
 
 Big builds are all about selecting and managing many parts at once.
 
-| Action | Hotkey |
-| --- | --- |
-| Add a part to your selection | Shift + Click |
-| Select with a box | Shift + Click and drag |
-| Select parts inside your current selection | Shift + K |
-| Group parts | Shift + G |
-| Clone | Shift + C |
-| Delete | Shift + X |
-| Undo | Shift + Z |
-| Redo | Shift + Y |
+| Action                                     | Hotkey                 |
+| ------------------------------------------ | ---------------------- |
+| Add a part to your selection               | Shift + Click          |
+| Select with a box                          | Shift + Click and drag |
+| Select parts inside your current selection | Shift + K              |
+| Group parts                                | Shift + G              |
+| Clone                                      | Shift + C              |
+| Delete                                     | Shift + X              |
+| Undo                                       | Shift + Z              |
+| Redo                                       | Shift + Y              |
 
 {% hint style="info" %}
 The selection, group and clone hotkeys come from upstream F3X. They aren't covered in the original Town wiki, so they may need a quick in-game check.
@@ -184,6 +177,10 @@ Deleting is rarely permanent, and you can usually bring things back with Undo. B
 * Save often. The save GUI (`!svg`) is the best option since it has a **backup menu** and makes juggling multiple plots easy.
 * Clearing your plot with `!clp` wipes the build but keeps the plot, so save first.
 * Plot owners can trust friends to build, but remember the responsibility that comes with it.
+
+## Building and plot commands
+
+See the [#building-and-plot-commands](../game-content/commands.md#building-and-plot-commands "mention").
 
 ## Take it to Roblox Studio
 
@@ -201,21 +198,21 @@ The **Decorate** tool adds visual effects like fire, smoke and sparkles. It's on
 
 ## Hotkey cheat sheet
 
-| Key | Action |
-| --- | --- |
-| `Z` | Move |
-| `X` | Resize |
-| `C` | Rotate |
-| `V` | Paint |
-| `B` | Surface |
-| `N` | Material |
-| `K` | Collision |
-| `J` | New Part |
-| `H` | Mesh |
-| `G` | Texture |
-| `U` | Lighting |
-| `R` (hold) | Snapping and colorpicker |
-| `Shift + P` | Export |
+| Key         | Action                   |
+| ----------- | ------------------------ |
+| `Z`         | Move                     |
+| `X`         | Resize                   |
+| `C`         | Rotate                   |
+| `V`         | Paint                    |
+| `B`         | Surface                  |
+| `N`         | Material                 |
+| `K`         | Collision                |
+| `J`         | New Part                 |
+| `H`         | Mesh                     |
+| `G`         | Texture                  |
+| `U`         | Lighting                 |
+| `R` (hold)  | Snapping and colorpicker |
+| `Shift + P` | Export                   |
 
 ## Good to know
 
@@ -226,30 +223,30 @@ The **Decorate** tool adds visual effects like fire, smoke and sparkles. It's on
 
 {% columns %}
 {% column %}
-<figure><img src=".gitbook/assets/F3Xmovecolor.png" alt=""><figcaption><p>Move tool</p></figcaption></figure>
+
 {% endcolumn %}
 
 {% column %}
-<figure><img src=".gitbook/assets/F3Xscalecolor.png" alt=""><figcaption><p>Scale tool</p></figcaption></figure>
-{% endcolumn %}
-{% endcolumns %}
 
-{% columns %}
-{% column %}
-<figure><img src=".gitbook/assets/F3Xrotatecolor.png" alt=""><figcaption><p>Rotate tool</p></figcaption></figure>
-{% endcolumn %}
-
-{% column %}
-<figure><img src=".gitbook/assets/F3Xpaintcolor.png" alt=""><figcaption><p>Paint tool</p></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
 {% columns %}
 {% column %}
-<figure><img src=".gitbook/assets/F3Xmulticolor1.png" alt=""><figcaption><p>Surface, material, mesh and texture tools</p></figcaption></figure>
+
 {% endcolumn %}
 
 {% column %}
-<figure><img src=".gitbook/assets/F3Xmulticolor2.png" alt=""><figcaption><p>Collision, new part and lighting tools</p></figcaption></figure>
+
+{% endcolumn %}
+{% endcolumns %}
+
+{% columns %}
+{% column %}
+
+{% endcolumn %}
+
+{% column %}
+
 {% endcolumn %}
 {% endcolumns %}

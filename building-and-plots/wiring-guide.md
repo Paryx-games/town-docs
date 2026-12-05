@@ -98,19 +98,13 @@ Set **R1** to the wire number. Set **R2** to its behavior. Use **Img** when the 
 {% step %}
 ### Group and enable the circuit
 
-Select every circuit part and press `Shift + G`. Type `!wc` to enable wiring. Type `!uwc` before editing.
+Select every circuit part and press `Shift + G`. See the command index to apply wiring or remove it before editing.
 {% endstep %}
 {% endstepper %}
 
-Editing a circuit? Always run `!uwc` first, make your changes, then run `!wc` again.
+Editing a circuit? Remove its wiring first, make your changes, then apply it again.
 
-| Action                            | Command or shortcut |
-| --------------------------------- | ------------------- |
-| Apply wiring                      | `!wc`               |
-| Remove wiring                     | `!uwc`              |
-| Group selected parts              | `Shift/Ctrl + G`    |
-| Ungroup selected group            | `Shift/Ctrl + U`    |
-| Select group or part in the group | `Shift/Ctrl + T`    |
+See the [#wiring-commands](../game-content/commands.md#wiring-commands "mention") and [#building-and-plot-commands](../game-content/commands.md#building-and-plot-commands "mention"). Start with the [building-guide.md](building-guide.md "mention") if you need Building Tools first.
 
 ***
 

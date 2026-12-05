@@ -51,7 +51,7 @@ Vehicle availability can change between Town updates. Spawn locations and stats 
 
 | Image                                    | Name                                                    | Location           | Speed (mph) | Acceleration (mph/s) | Capacity |
 | ---------------------------------------- | ------------------------------------------------------- | ------------------ | ----------- | -------------------- | -------- |
-| ![](<../.gitbook/assets/image (24).png>) | [Humvee](weapons.md#humvee)                             | Standalone Garages | 65          | 10                   | 5        |
+| ![](<../.gitbook/assets/image (14).png>) | [Humvee](weapons.md#humvee)                             | Standalone Garages | 65          | 10                   | 5        |
 | ![](<../.gitbook/assets/image (23).png>) | [Jeep](weapons.md#jeep)                                 | Gas Station        | 50          | ???                  | 4        |
 | ![](<../.gitbook/assets/image (25).png>) | [2023 Vector R5-999S\*](weapons.md#2023-vector-r5-999s) | N/A                | N/A         | N/A                  | 1        |
 
@@ -117,7 +117,7 @@ On December 27th, 2024, a new design was introduced in an update for Town Debug 
 {% endcolumn %}
 
 {% column %}
-<figure><img src="../.gitbook/assets/image (20).png" alt=""><figcaption><p>Original Humvee model.</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (18).png" alt=""><figcaption><p>Original Humvee model.</p></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 

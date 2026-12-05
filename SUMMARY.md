@@ -11,3 +11,4 @@
 
 * [Maps](game-content/maps.md)
 * [Vehicles](game-content/weapons.md)
+* [Commands](game-content/commands.md)
