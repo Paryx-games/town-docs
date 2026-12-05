@@ -38,6 +38,7 @@ metaLinks:
 tags:
   - wiring
   - f3x
+  - commands
 ---
 
 # Wiring guide

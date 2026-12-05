@@ -14,3 +14,7 @@
   label: private server
   icon: lock
   color: red
+- tag: public-server
+  label: public server
+  icon: lock-open
+  color: green

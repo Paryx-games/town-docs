@@ -6,4 +6,4 @@
 
 * [Wiring guide](game-and-content/wiring-guide.md)
 * [Maps](game-and-content/maps.md)
-* [Weapons](game-and-content/weapons.md)
+* [Vehicles](game-and-content/weapons.md)
