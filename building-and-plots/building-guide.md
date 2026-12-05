@@ -5,7 +5,7 @@ cover: ../.gitbook/assets/image (20).png
 coverY: -32.580357142857146
 coverHeight: 480
 layout:
-  width: default
+  width: wide
   cover:
     visible: true
     size: background
@@ -28,6 +28,10 @@ layout:
     visible: true
   anchors:
     visible: true
+tags:
+  - f3x
+  - commands
+  - public-server
 ---
 
 # Building guide
@@ -221,32 +225,34 @@ The **Decorate** tool adds visual effects like fire, smoke and sparkles. It's on
 
 ## Gallery
 
+Common Building Tools (btools) colors and modes include:
+
 {% columns %}
 {% column %}
-
+<figure><img src="../.gitbook/assets/image (26).png" alt=""><figcaption><p>Building Tools in move mode</p></figcaption></figure>
 {% endcolumn %}
 
 {% column %}
-
+<figure><img src="../.gitbook/assets/image (27).png" alt=""><figcaption><p>Building Tools in scale mode</p></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
 {% columns %}
 {% column %}
-
+<figure><img src="../.gitbook/assets/image (28).png" alt=""><figcaption><p>Building Tools in rotate mode</p></figcaption></figure>
 {% endcolumn %}
 
 {% column %}
-
+<figure><img src="../.gitbook/assets/image (29).png" alt=""><figcaption><p>Building Tools in paint mode</p></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}
 
 {% columns %}
 {% column %}
-
+<figure><img src="../.gitbook/assets/image (30).png" alt=""><figcaption><p>Building tools in surface, material, mesh, and texture modes</p></figcaption></figure>
 {% endcolumn %}
 
 {% column %}
-
+<figure><img src="../.gitbook/assets/image (31).png" alt=""><figcaption><p>Building tools in collision, new part, and lighting tools</p></figcaption></figure>
 {% endcolumn %}
 {% endcolumns %}

@@ -1,6 +1,32 @@
 ---
 description: Every command for creating, saving, rotating and sharing your plot.
 icon: terminal
+layout:
+  width: wide
+  title:
+    visible: true
+  description:
+    visible: true
+  tableOfContents:
+    visible: true
+  outline:
+    visible: true
+  pagination:
+    visible: true
+  metadata:
+    visible: true
+  tags:
+    visible: true
+  actions:
+    visible: true
+  anchors:
+    visible: true
+tags:
+  - commands
+  - private-server
+  - public-server
+  - wiring
+  - f3x
 ---
 
 # Commands
