@@ -45,6 +45,10 @@ In Town, vehicles can be spawned at certain locations on the map to make travell
 Vehicles marked with \* are **Town Debug exclusive**.
 {% endhint %}
 
+{% hint style="warning" %}
+Vehicle availability can change between Town updates. Spawn locations and stats may differ from this guide.
+{% endhint %}
+
 | Image                                    | Name                                                    | Location           | Speed (mph) | Acceleration (mph/s) | Capacity |
 | ---------------------------------------- | ------------------------------------------------------- | ------------------ | ----------- | -------------------- | -------- |
 | ![](<../.gitbook/assets/image (24).png>) | [Humvee](weapons.md#humvee)                             | Standalone Garages | 65          | 10                   | 5        |
@@ -135,6 +139,10 @@ Spawned at the Gas Station (Fuel Dispenser 1).
 | Windshield   | Can be flipped up or down (no bullet resistance) |
 
 The Jeep is a jeep that resembles that of a Jeep. It has 4 seats with a roof or protection for the driver and passengers, and it is the fastest car (acceleration wise) in one piece.
+
+{% hint style="danger" %}
+Avoid shooting the Jeep's rear gas canister. It can destroy the vehicle and harm nearby players.
+{% endhint %}
 
 ### Tires
 
