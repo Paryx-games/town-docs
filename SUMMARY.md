@@ -2,8 +2,12 @@
 
 * [Home](README.md)
 
-## Game and Content
+## Building and Plots
 
-* [Wiring guide](game-and-content/wiring-guide.md)
-* [Maps](game-and-content/maps.md)
-* [Vehicles](game-and-content/weapons.md)
+* [Building guide](building-and-plots/building-guide.md)
+* [Wiring guide](building-and-plots/wiring-guide.md)
+
+## Game Content
+
+* [Maps](game-content/maps.md)
+* [Vehicles](game-content/weapons.md)
