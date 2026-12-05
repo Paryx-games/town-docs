@@ -104,7 +104,7 @@ Select every circuit part and press `Shift + G`. See the command index to apply 
 
 Editing a circuit? Remove its wiring first, make your changes, then apply it again.
 
-See the [#wiring-commands](../game-content/commands.md#wiring-commands "mention") and [#building-and-plot-commands](../game-content/commands.md#building-and-plot-commands "mention"). Start with the [building-guide.md](building-guide.md "mention") if you need Building Tools first.
+See the [#wiring-commands](../game-content/commands.md#wiring-commands "mention") and [#building-and-plot-commands](../game-content/commands.md#building-and-plot-commands "mention"). Spawn Building Tools with `!bt` or `!btools`, then start with the [building-guide.md](building-guide.md "mention").
 
 ***
 

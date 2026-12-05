@@ -57,7 +57,7 @@ To use Building Tools you need **all three** of these:
 Here's the fastest path from nothing to something:
 
 1. **Claim a plot** with `!pc`.
-2. **Get the tools** with `!btools`.
+2. **Get the tools** with `!bt` or `!btools`.
 3. **Make a part.** Open the New Part tool (`J`) and pick a shape. A Normal part is a good start.
 4. **Shape it.** Use Move (`Z`) to position it, Resize (`X`) to stretch it, and Rotate (`C`) to turn it.
 5. **Style it.** Paint (`V`) for color, Material (`N`) for texture and feel.

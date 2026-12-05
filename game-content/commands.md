@@ -39,7 +39,7 @@ Everything you need to manage plots, circuits, meshes, and private-server maps. 
 
 | Command   | Alias         | What it does                                    |
 | --------- | ------------- | ----------------------------------------------- |
-| `!btools` | —             | Gives you Building Tools                        |
+| `!btools` | `!bt`         | Gives you Building Tools                        |
 | `!pc`     | `!createplot` | Creates a 99x99 plot                            |
 | `!clp`    | `!clearplot`  | Clears your plot without deleting it            |
 | `!rmp`    | `!removeplot` | Deletes your plot and frees it for someone else |
@@ -85,7 +85,7 @@ Only the plot owner can use `!wc` and `!uwc`. Group every circuit part before ap
 
 #### Get Building Tools
 
-`!btools`
+`!btools` or `!bt`
 
 Gives you Building Tools. Use it after claiming a plot.
 
