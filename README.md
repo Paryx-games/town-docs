@@ -39,7 +39,7 @@ Build better bases in Town. Learn the wiring system, find private-server maps, a
 
 ### Starter Guides
 
-<table data-view="cards"><thead><tr><th>Guide</th><th data-card-target data-type="content-ref">Open</th></tr></thead><tbody><tr><td><strong>Wiring guide</strong><br>Build interactive doors, buttons, cameras, sounds, and logic circuits.</td><td><a href="game-and-content/wiring-guide.md">wiring-guide.md</a></td></tr><tr><td><strong>Maps</strong><br>Browse maps available in private servers and their commands.</td><td><a href="game-and-content/maps.md">maps.md</a></td></tr><tr><td><strong>Vehicles</strong><br>Compare public-server and archived vehicles, including stats and capabilities.</td><td><a href="game-and-content/weapons.md">weapons.md</a></td></tr></tbody></table>
+<table data-card-wrap="false" data-view="cards"><thead><tr><th>Guide</th><th data-card-target data-type="content-ref">Open</th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><strong>Wiring guide</strong><br>Build interactive doors, buttons, cameras, sounds, and logic circuits.</td><td><a href="game-and-content/wiring-guide.md">wiring-guide.md</a></td><td><a href=".gitbook/assets/attachment.gif">attachment.gif</a></td></tr><tr><td><strong>Maps</strong><br>Browse maps available in private servers and their commands.</td><td><a href="game-and-content/maps.md">maps.md</a></td><td><a href=".gitbook/assets/image (8).png">image (8).png</a></td></tr><tr><td><strong>Vehicles</strong><br>Compare public-server and archived vehicles, including stats and capabilities.</td><td><a href="game-and-content/weapons.md">weapons.md</a></td><td><a href=".gitbook/assets/image (15).png">image (15).png</a></td></tr></tbody></table>
 
 ### Start here
 
