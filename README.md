@@ -33,13 +33,23 @@ layout:
 
 ## Welcome
 
-Build better bases in Town. Learn the wiring system, find private-server maps, and get back to creating.
+Build better bases in Town. Learn the wiring system, find private-server maps, and get back to creating.&#x20;
 
-<a href="game-and-content/wiring-guide.md" class="button primary" data-icon="bolt">Start building</a><button type="button" class="button primary" data-action="search" data-icon="magnifying-glass">Search the docs…</button>
+<a href="game-and-content/wiring-guide.md" class="button primary" data-icon="bolt">Start building</a><button type="button" class="button primary" data-action="search" data-icon="magnifying-glass">Search the docs…</button><a href="https://discord.gg/hapless" class="button secondary" data-icon="discord">Town Discord</a>
 
 ### Starter Guides
 
 <table data-card-wrap="false" data-view="cards"><thead><tr><th>Guide</th><th data-card-target data-type="content-ref">Open</th><th data-hidden data-card-cover data-type="image">Cover image</th></tr></thead><tbody><tr><td><strong>Wiring guide</strong><br>Build interactive doors, buttons, cameras, sounds, and logic circuits.</td><td><a href="game-and-content/wiring-guide.md">wiring-guide.md</a></td><td><a href=".gitbook/assets/attachment.gif">attachment.gif</a></td></tr><tr><td><strong>Maps</strong><br>Browse maps available in private servers and their commands.</td><td><a href="game-and-content/maps.md">maps.md</a></td><td><a href=".gitbook/assets/image (8).png">image (8).png</a></td></tr><tr><td><strong>Vehicles</strong><br>Compare public-server and archived vehicles, including stats and capabilities.</td><td><a href="game-and-content/weapons.md">weapons.md</a></td><td><a href=".gitbook/assets/image (15).png">image (15).png</a></td></tr></tbody></table>
+
+### What is town?
+
+Town is a game where you build bases and... shoot people\
+\
+As the game description says,
+
+> Fps base building sandbox set in Nowhere Ville, USA.
+
+The game has some lore, which I'll cover eventually.
 
 ### Start here
 
