@@ -67,7 +67,7 @@ Do that a few times and you've got walls, a floor and a roof. Everything else in
 
 ## Know your plot
 
-Your plot is your build space. Stay inside it.
+Your plot is your build space. You can't build outside of it. If something ends up outside your plot, it is impossible to retrieve without a mod's help.
 
 | Thing  | Value                                                                                                           |
 | ------ | --------------------------------------------------------------------------------------------------------------- |

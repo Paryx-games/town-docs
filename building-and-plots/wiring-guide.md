@@ -102,7 +102,7 @@ Select every circuit part and press `Shift + G`. See the command index to apply 
 {% endstep %}
 {% endstepper %}
 
-Editing a circuit? Remove its wiring first, make your changes, then apply it again.
+Editing a circuit? Remove its wiring first (`!uwc`), make your changes, then rewire it. (`!wc`)
 
 See the [#wiring-commands](../game-content/commands.md#wiring-commands "mention") and [#building-and-plot-commands](../game-content/commands.md#building-and-plot-commands "mention"). Spawn Building Tools with `!bt` or `!btools`, then start with the [building-guide.md](building-guide.md "mention").
 
@@ -151,7 +151,9 @@ Every Main Game wire at a glance. Details for each one are in the sections below
 
 Use these wires to create doors, moving platforms, and animated objects. Activating the group moves the part from Start to End. Deactivating it returns the part to Start.
 
-<table><thead><tr><th width="90">Wire (R1)</th><th>Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>1</strong></td><td><strong>Start position</strong></td><td>Sets where the part begins.</td><td><strong>R2:</strong> seconds to reach the end. <strong>Img:</strong> activation sound.</td></tr><tr><td><strong>2</strong></td><td><strong>End position</strong></td><td>Sets where the part ends.</td><td><strong>R2:</strong> seconds to return. <strong>Img:</strong> deactivation sound.</td></tr><tr><td><strong>11</strong></td><td><strong>Easing style</strong></td><td>Changes the movement curve. Needs wires 1 and 2 in the same group.</td><td><strong>R2:</strong> <code>1</code> Linear (default), <code>2</code> Sine, <code>3</code> Quadratic, <code>4</code> Cubic, <code>5</code> Quartic, <code>6</code> Quintic, <code>7</code> Exponential, <code>8</code> Circular, <code>9</code> Bounce, <code>10</code> Elastic, <code>11</code> Back. <strong>Img:</strong> when it applies (see below).</td></tr><tr><td><strong>12</strong></td><td><strong>Easing direction</strong></td><td>Controls where the easing applies. Optional.</td><td><strong>R2:</strong> <code>1</code> In, <code>2</code> Out, <code>3</code> InOut. <strong>Img:</strong> when it applies (see below).</td></tr></tbody></table>
+<table><thead><tr><th width="90">Wire (R1)</th><th>Name</th><th>Use</th><th>Settings</th></tr></thead><tbody><tr><td><strong>1</strong></td><td><strong>Start position</strong></td><td>Sets where the part begins.</td><td><strong>R2:</strong> seconds to return to Start. <strong>Img:</strong> activation sound.</td></tr><tr><td><strong>2</strong></td><td><strong>End position</strong></td><td>Sets where the part ends.</td><td><strong>R2:</strong> seconds to reach End. <strong>Img:</strong> deactivation sound.</td></tr><tr><td><strong>11</strong></td><td><strong>Easing style</strong></td><td>Changes the movement curve. Needs wires 1 and 2 in the same group.</td><td><strong>R2:</strong> <code>1</code> Linear (default), <code>2</code> Sine, <code>3</code> Quadratic, <code>4</code> Cubic, <code>5</code> Quartic, <code>6</code> Quintic, <code>7</code> Exponential, <code>8</code> Circular, <code>9</code> Bounce, <code>10</code> Elastic, <code>11</code> Back. <strong>Img:</strong> when it applies (see below).</td></tr><tr><td><strong>12</strong></td><td><strong>Easing direction</strong></td><td>Controls where the easing applies. Optional.</td><td><strong>R2:</strong> <code>1</code> In, <code>2</code> Out, <code>3</code> InOut. <strong>Img:</strong> when it applies (see below).</td></tr></tbody></table>
+
+For example, wire **2** with **R2** `0.5` reaches End in `0.5` seconds. Wire **1** with **R2** `5` returns to Start in `5` seconds.
 
 For wires **11** and **12**, **Img** chooses when the setting applies: `0` or blank for activation and deactivation, `1` for deactivation only, `2` for activation only.
 
@@ -194,6 +196,8 @@ Normally a force gate reacts to its sender turning on or off, and **R2** picks t
 * A **non-forcing signal** is a normal signal. It does not push the object into a set state.
 
 **Img `1`: Wire Interruption Mode** (R1 `5`, Img `1`)
+
+An **interruption** occurs when a signal arrives while the receiving part is still moving, or before its movement timer finishes.
 
 | R2  | Behavior                                                  | Door example                                        |
 | --- | --------------------------------------------------------- | --------------------------------------------------- |
@@ -396,12 +400,12 @@ Since the 12/03/26 update, wires 17 to 19 move along with the non-wire parts in 
 
 #### Sound effect settings (wire 15)
 
-| Img | Effect      | Settings                                                                                                           |
-| --- | ----------- | ------------------------------------------------------------------------------------------------------------------ |
-| `1` | Pitch shift | **R2:** octave, `0.5` to `2`.                                                                                      |
-| `2` | Distortion  | **R2:** level, above `0` up to `1`.                                                                                |
-| `3` | Equalizer   | **R2:** low gain, `0` to `90`. **O1:** mid gain. **O2:** high gain. Mid and high range: `-80` to `10`.             |
-| `4` | Chorus      | **R2:** depth, `0` to `1`. **O1:** rate. **O2:** mix. See [Known gaps](wiring-guide.md#known-gaps) for the ranges. |
+| Img | Effect      | Settings                                                                                               |
+| --- | ----------- | ------------------------------------------------------------------------------------------------------ |
+| `1` | Pitch shift | **R2:** octave, `0.5` to `2`.                                                                          |
+| `2` | Distortion  | **R2:** level, above `0` up to `1`.                                                                    |
+| `3` | Equalizer   | **R2:** low gain, `0` to `90`. **O1:** mid gain. **O2:** high gain. Mid and high range: `-80` to `10`. |
+| `4` | Chorus      | **R2:** depth, `0` to `1`. **O1:** rate. **O2:** mix.                                                  |
 
 **Equalizer note:** low gain uses the same range as Roblox but shifted up by 80, so `0` to `90` here is the real range.
 
@@ -435,10 +439,8 @@ Wire not doing anything? Check these in order:
 
 ## Known gaps
 
-* Chorus rate and mix ranges may be reversed. The update notes list rate as `0` to `1` and mix as `0` to `20`, which is the opposite of how Roblox defines them.
-* Multi-Bitwise Mode (logic gate Img `1`) only has its setup rules documented. How it picks the operation and maps inputs to outputs is not explained.
-* Wire Interruption Mode (force gate Img `1`) does not define what counts as an interruption.
-* Wire 1 and 2 **R2** is unconfirmed. This guide says Start's R2 is the time to reach the end and End's R2 is the time to return. The Fandom wiki says the reverse.
+* **Chorus:** the rate and mix ranges may be reversed. The update notes list rate as `0` to `1` and mix as `0` to `20`, opposite to Roblox's definitions.
+* **Multi-Bitwise Mode:** the setup rules are known, but the operation selection and input-to-output mapping are not documented.
 
 ***
 
