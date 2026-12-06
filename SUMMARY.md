@@ -12,3 +12,12 @@
 * [Maps](game-content/maps.md)
 * [Vehicles](game-content/weapons.md)
 * [Commands](game-content/commands.md)
+
+## Combat
+
+* [Guns](combat/guns/README.md)
+  * [Barrett](combat/guns/barrett.md)
+* [Attachments](combat/attachments/README.md)
+  * [Scope](combat/attachments/scope.md)
+* [Armors](combat/armors/README.md)
+  * [FBI](combat/armors/fbi.md)
